@@ -1,0 +1,6 @@
+{
+  "name": "KASSAB COMPANY",
+  "description": "شركة كساب لضرب الأرز وتعبئة وتجارة وتوزيع المواد الغذائية — منصة التجارة الذكية للعملاء والتجار والموزعين مع إدارة الطلبات والمخزون والتوصيل الداخلي والعروض والهدايا.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
